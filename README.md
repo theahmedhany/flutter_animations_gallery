@@ -85,8 +85,8 @@ lib/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/flutter-animations-gallery.git
-   cd flutter-animations-gallery
+   git clone https://github.com/theahmedhany/flutter_animations_gallery.git
+   cd flutter_animations_gallery
    ```
 
 2. **Install dependencies**
